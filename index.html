@@ -1,10 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <base href="/ ">  
+  <base href="/">  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Julia Quintana</title>
+    <meta name="description" content="Portfolio of Julia Quintana: illustration, graphic design, concept art and sketchbook.">
+    <link rel="canonical" href="https://juliaquintana.es/">
+    <meta property="og:title" content="Julia Quintana">
+    <meta property="og:description" content="Portfolio of Julia Quintana: illustration, graphic design, concept art and sketchbook.">
+    <meta property="og:image" content="https://juliaquintana.es/img/ilustracion/Freddie%20Mercury/1.webp">
+    <meta property="og:url" content="https://juliaquintana.es/">
+    <link rel="icon" type="image/png" href="/img/cropped-Logo.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <!-- Lightbox CSS removed (Fancybox used) -->
@@ -59,7 +66,7 @@
     </div>
 
       <div style="text-align:center;">
-            <img src="/img/miau.png" alt="JQ signature" width="300" height="287" style="max-width:100%; height:auto;">
+            <img src="/img/miau.webp" alt="JQ signature" width="300" height="132" style="max-width:100%; height:auto;">
         </div>
     <div class="header-rrsslogos centered-rrss">
     <a href="/img/CV/CV julia Quintana.pdf" target="_blank" rel="noopener">
@@ -71,7 +78,7 @@
     <a href="https://www.instagram.com/juliaq.art/" target="_blank" rel="noopener">
         <img src="/img/logos/instagram-circle.png" alt="Instagram logo" class="rss-logo">
     </a>
-    <a href="mailto:juliaquintanacabeza21@gmail.com" target="_blank" rel="noopener">
+    <a href="mailto:juliaquintanacabeza21@gmail.com">
         <img src="/img/logos/mail_logo.png" alt="Email logo" class="rss-logo">
     </a>
     </div>
@@ -132,8 +139,6 @@
             Fancybox.bind('[data-fancybox]', {
               mainClass: "fancybox-with-margin",
 
-              mainClass: "fancybox-with-margin",
-
               Carousel: {
                 Thumbs: false,
                 Toolbar: {
@@ -162,7 +167,6 @@
 
       function initSwiper() {
         if (document.querySelector('.mySwiper')) {
-          console.log('initSwiper: checking Swiper availability', typeof Swiper, document.querySelectorAll('.swiper-slide').length);
           if (typeof Swiper === 'undefined') {
             console.error('Swiper is not available on window; slider will not initialize');
             return;
